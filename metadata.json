@@ -1,0 +1,7 @@
+{
+  "name": "ChromeVision Analyst",
+  "description": "An advanced chart analysis tool powered by the Chrome Traders strategy and Gemini AI to identify high-probability trading setups, market structure, and liquidity zones.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
